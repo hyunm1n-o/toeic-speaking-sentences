@@ -1,0 +1,1053 @@
+{
+  "categories": [
+    {
+      "id": "part3",
+      "name": "Part 3 · 찬반·이유 만능문장",
+      "description": "찬반/이유를 묻는 문제에 바로 쓰는 만능문장 50개. 각 문장 앞의 태그는 어떤 주제에 쓸 수 있는지 알려줘요.",
+      "notes": "",
+      "sentences": [
+        {
+          "id": "p3-1",
+          "tag": "스트레스",
+          "template": "It relieves my stress. I'm stressed out these days. So, I need this.",
+          "translation": "이것은 나의 스트레스를 풀어 준다. 나는 요즘 스트레스를 많이 받았다. 그래서 이것이 필요하다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-2",
+          "tag": "돈 절약",
+          "template": "It's cheaper, so I can save money.",
+          "translation": "이것은 더 싸서 돈을 절약할 수 있다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-3",
+          "tag": "가격",
+          "template": "The price is reasonable.",
+          "translation": "가격이 저렴하다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-4",
+          "tag": "시간 절약",
+          "template": "It's faster, so I can save time.",
+          "translation": "이것은 더 빨라서 시간을 절약할 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-5",
+          "tag": "유용한 정보 1",
+          "template": "I can get a lot of useful information from my friends.",
+          "translation": "나는 친구들에게 많은 유용한 정보를 얻을 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-6",
+          "tag": "유용한 정보 2",
+          "template": "I can get a lot of useful information from books.",
+          "translation": "나는 책에서 많은 유용한 정보를 얻을 수 있다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-7",
+          "tag": "유용한 정보 3",
+          "template": "I can get a lot of useful information on the Internet.",
+          "translation": "나는 인터넷에서 많은 유용한 정보를 얻을 수 있다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-8",
+          "tag": "믿을 만한 정보",
+          "template": "It's more reliable, so the information is more trustworthy.",
+          "translation": "이것은 더 믿을 만해서 정보가 더 신뢰가 간다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-9",
+          "tag": "언제 어디서나",
+          "template": "I can get information anytime anywhere on my smartphone.",
+          "translation": "나는 정보를 언제 어디서나 내 스마트폰으로 얻을 수 있다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-10",
+          "tag": "대면 장점 1",
+          "template": "It is more personal, and builds a closer relationship.",
+          "translation": "이것은 더 개인적이고 더 밀접한 인간관계를 쌓을 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-11",
+          "tag": "대면 장점 2",
+          "template": "It causes less misunderstanding.",
+          "translation": "이것은 오해를 덜 불러일으킨다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-12",
+          "tag": "좋아하는 일",
+          "template": "It's my favorite thing to do.",
+          "translation": "이것은 내가 가장 좋아하는 일이다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-13",
+          "tag": "행복",
+          "template": "It makes me happy, and I can forget about my worries.",
+          "translation": "이것은 나를 행복하게 해주고, 나는 걱정 근심을 잊을 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-14",
+          "tag": "좋은 시설",
+          "template": "It has great facilities.",
+          "translation": "이것은 좋은 시설을 가지고 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-15",
+          "tag": "핫플레이스",
+          "template": "It's a well-liked place so people love it.",
+          "translation": "이곳은 인기 있는 곳이라, 사람들이 좋아한다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-16",
+          "tag": "예산 부족 1",
+          "template": "I'm a student so my budget is tight.",
+          "translation": "나는 학생이라 예산이 빠듯하다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-17",
+          "tag": "예산 부족 2",
+          "template": "I can't afford to buy expensive things.",
+          "translation": "나는 비싼 것을 살 여유가 없다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-18",
+          "tag": "돈 낭비 1",
+          "template": "I don't want to waste too much money on that.",
+          "translation": "나는 그것에 지나치게 많은 돈을 쓰고 싶지 않다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-19",
+          "tag": "돈 낭비 2",
+          "template": "It's a waste of money.",
+          "translation": "이것은 돈 낭비다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-20",
+          "tag": "시간 부족 1",
+          "template": "I'm a student and I'm so busy with my school work.",
+          "translation": "나는 학생이다 그래서 학업에 바쁘다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-21",
+          "tag": "시간 부족 2",
+          "template": "I don't have much time.",
+          "translation": "나는 시간이 많이 없다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-22",
+          "tag": "시간 부족 3",
+          "template": "I don't want to waste too much time on that.",
+          "translation": "나는 그것에 지나치게 많은 시간을 낭비하기 싫다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-23",
+          "tag": "시간 낭비",
+          "template": "It's a waste of time.",
+          "translation": "이것은 시간 낭비다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-24",
+          "tag": "재미",
+          "template": "It's more fun and entertaining, so I don't get bored.",
+          "translation": "이것은 더 재밌고 즐거움을 주는 일이다. 그래서 나는 지루해지지 않는다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-25",
+          "tag": "같이 1",
+          "template": "I think it's more fun to do things in a group.",
+          "translation": "나는 같이 하는 것이 더 재미있다고 생각한다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-26",
+          "tag": "같이 2",
+          "template": "I can meet new people and make friends.",
+          "translation": "나는 새로운 사람을 만날 수 있고 친구를 만들 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-27",
+          "tag": "혼자 1",
+          "template": "I feel more comfortable and I can focus better.",
+          "translation": "나는 더 편안함을 느끼고 더 잘 집중할 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-28",
+          "tag": "혼자 2",
+          "template": "I don't have to waste time waiting for other people.",
+          "translation": "나는 다른 사람들을 기다리느라 시간을 낭비할 필요가 없다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-29",
+          "tag": "집 1",
+          "template": "I feel more comfortable at home.",
+          "translation": "나는 집에서 더 편안함을 느낀다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-30",
+          "tag": "집 2",
+          "template": "I can save time because I don't have to waste time going out.",
+          "translation": "나는 시간을 절약할 수 있다 왜냐하면 나는 밖에 나가느라 시간을 낭비할 필요가 없기 때문이다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-31",
+          "tag": "새로운 것 1",
+          "template": "They are too old so I think it's good to have new ones.",
+          "translation": "그것들은 너무 오래 되어서 새로운 것이 생기면 좋을 것 같다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-32",
+          "tag": "새로운 것 2",
+          "template": "They are too outdated so I think it's good to have new ones.",
+          "translation": "그것들은 너무 구식이어서 새로운 것이 있으면 더 나을 것 같다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-33",
+          "tag": "새로운 것 3",
+          "template": "If we have more stores here, it would be more convenient.",
+          "translation": "여기에 더 많은 가게가 있다면, 더 편리할 것이다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-34",
+          "tag": "필요 1",
+          "template": "It's very necessary for me.",
+          "translation": "이것은 나에게 매우 필요한 것이다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-35",
+          "tag": "필요 2",
+          "template": "I frequently use it.",
+          "translation": "나는 그것을 자주 이용한다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-36",
+          "tag": "좋은 경험 1",
+          "template": "It makes me happy and I can have a great experience.",
+          "translation": "이것은 나를 행복하게 해주고, 나는 좋은 경험을 할 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-37",
+          "tag": "좋은 경험 2",
+          "template": "They provide a happy environment and a pleasant experience.",
+          "translation": "그들은 행복한 분위기와 기분 좋은 경험을 제공한다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-38",
+          "tag": "믿을 만한 제품",
+          "template": "It's more reliable and I can trust the product.",
+          "translation": "이것은 더 믿을 만해서 나는 그 제품을 신뢰할 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-39",
+          "tag": "인기있는 것",
+          "template": "It's a popular item so people will love it.",
+          "translation": "이것은 인기있는 아이템인지라 사람들이 좋아할 것이다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-40",
+          "tag": "선물 1",
+          "template": "It has sentimental value.",
+          "translation": "이것은 의미가 깊다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-41",
+          "tag": "도전",
+          "template": "I like to try new things.",
+          "translation": "나는 새로운 것을 시도해 보는 것을 좋아한다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-42",
+          "tag": "선물 2",
+          "template": "It's a good gift.",
+          "translation": "이것은 좋은 선물이다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-43",
+          "tag": "루틴 1",
+          "template": "It's part of my routine.",
+          "translation": "이것은 내 일상의 일부이다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-44",
+          "tag": "루틴 2",
+          "template": "It's my habit.",
+          "translation": "이것은 내 습관이다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-45",
+          "tag": "좋아한다 1",
+          "template": "I really liked it.",
+          "translation": "난 그것이 정말 좋았었다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-46",
+          "tag": "좋아한다 2",
+          "template": "It was great.",
+          "translation": "그것은 훌륭했다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-47",
+          "tag": "좋아한다 3",
+          "template": "It was awesome.",
+          "translation": "그것은 매우 근사했다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-48",
+          "tag": "장점 1",
+          "template": "It's cheaper and faster.",
+          "translation": "이것은 더 싸고 빠르다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p3-49",
+          "tag": "장점 2",
+          "template": "It's very convenient and useful.",
+          "translation": "이것은 매우 편리하고 유용하다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p3-50",
+          "tag": "장점 3",
+          "template": "It's very helpful for me.",
+          "translation": "이것은 나에게 매우 도움이 된다.",
+          "blanks": [],
+          "memorized": true
+        }
+      ]
+    },
+    {
+      "id": "p5-exp-edu",
+      "name": "Part 5 · 경험 & 교육",
+      "description": "",
+      "notes": "",
+      "sentences": [
+        {
+          "id": "p5-exp-edu-1",
+          "tag": "",
+          "template": "They can learn new things.",
+          "translation": "그들은 새로운 것들을 배울 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-exp-edu-2",
+          "tag": "",
+          "template": "They can meet new people and expand their network.",
+          "translation": "그들은 새로운 사람을 만나고 인맥을 넓힐 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-exp-edu-3",
+          "tag": "",
+          "template": "They can have a lot of (new) experience and broaden their perspective.",
+          "translation": "그들은 많은 것을 경험하고 그들의 견문을 넓힐 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-exp-edu-4",
+          "tag": "",
+          "template": "They can't make good decisions because they are not mature enough.",
+          "translation": "그들은 좋은 결정을 하지 못하는데, 왜냐하면 그들은 아직 충분히 성숙하지 못했기 때문이다.",
+          "blanks": [],
+          "memorized": false
+        }
+      ]
+    },
+    {
+      "id": "p5-focus",
+      "name": "Part 5 · 집중",
+      "description": "",
+      "notes": "",
+      "sentences": [
+        {
+          "id": "p5-focus-1",
+          "tag": "",
+          "template": "They will be distracted.",
+          "translation": "그들은 집중을 못하게 될 것이다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p5-focus-2",
+          "tag": "",
+          "template": "They can't focus on their studies/work.",
+          "translation": "그들은 그들의 학업/업무에 집중할 수 없다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-focus-3",
+          "tag": "",
+          "template": "They can't get good grades at school.",
+          "translation": "그들은 학교에서 좋은 성적을 받을 수 없다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-focus-4",
+          "tag": "",
+          "template": "They will fall behind in class.",
+          "translation": "그들은 학업이 뒤처질 것이다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-focus-5",
+          "tag": "",
+          "template": "They can't work efficiently.",
+          "translation": "그들은 효율적으로 일할 수 없다.",
+          "blanks": [],
+          "memorized": false
+        }
+      ]
+    },
+    {
+      "id": "p5-money-save",
+      "name": "Part 5 · 돈 - 절약",
+      "description": "",
+      "notes": "",
+      "sentences": [
+        {
+          "id": "p5-money-save-1",
+          "tag": "",
+          "template": "They can save money.",
+          "translation": "그들은 돈을 절약할 수 있다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p5-money-save-2",
+          "tag": "",
+          "template": "The cost of living is too high.",
+          "translation": "생활비가 너무 비싸다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-money-save-3",
+          "tag": "",
+          "template": "They can't make a living.",
+          "translation": "그들은 먹고 살기가 힘들다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-money-save-4",
+          "tag": "",
+          "template": "I can get a higher salary.",
+          "translation": "나는 더 높은 급여를 받을 수 있다.",
+          "blanks": [],
+          "memorized": true
+        }
+      ]
+    },
+    {
+      "id": "p5-money-use",
+      "name": "Part 5 · 돈 - 돈의 쓰임",
+      "description": "",
+      "notes": "",
+      "sentences": [
+        {
+          "id": "p5-money-use-1",
+          "tag": "",
+          "template": "The cost of N is too expensive.",
+          "translation": "N의 가격이 너무 비싸다.",
+          "blanks": [
+            "N"
+          ],
+          "memorized": true
+        },
+        {
+          "id": "p5-money-use-2",
+          "tag": "",
+          "template": "It's a waste of money.",
+          "translation": "이것은 돈 낭비다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p5-money-use-3",
+          "tag": "",
+          "template": "That's a good investment because it makes lives better.",
+          "translation": "그것은 좋은 투자인데, 왜냐하면 삶을 더 낫게 만들어준다.",
+          "blanks": [],
+          "memorized": false
+        }
+      ]
+    },
+    {
+      "id": "p5-alone-vs-group",
+      "name": "Part 5 · 혼자 vs 같이 (사람 적은 곳 vs 많은 곳)",
+      "description": "",
+      "notes": "",
+      "sentences": [
+        {
+          "id": "p5-alone-vs-group-1",
+          "tag": "",
+          "template": "They can focus better.",
+          "translation": "그들은 더 잘 집중할 수 있다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p5-alone-vs-group-2",
+          "tag": "",
+          "template": "They will not be distracted by others.",
+          "translation": "그들은 다른 사람들에게 방해받지 않을 것이다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-alone-vs-group-3",
+          "tag": "",
+          "template": "They can set their own schedule.",
+          "translation": "그들은 그들의 스케줄을 정할 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-alone-vs-group-4",
+          "tag": "",
+          "template": "They can have more freedom.",
+          "translation": "그들은 더 자유로울 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-alone-vs-group-5",
+          "tag": "",
+          "template": "They feel more comfortable.",
+          "translation": "그들은 더 편안함을 느낀다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-alone-vs-group-6",
+          "tag": "",
+          "template": "It's fun and entertaining.",
+          "translation": "이것은 재밌고 즐거움을 준다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-alone-vs-group-7",
+          "tag": "",
+          "template": "They can get information and share it with other people.",
+          "translation": "그들은 정보를 얻고 다른 사람과 공유할 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-alone-vs-group-8",
+          "tag": "",
+          "template": "It feels more like a family.",
+          "translation": "더 가족처럼 느껴진다.",
+          "blanks": [],
+          "memorized": false
+        }
+      ]
+    },
+    {
+      "id": "p5-tech-pros",
+      "name": "Part 5 · 기술 - 장점",
+      "description": "",
+      "notes": "",
+      "sentences": [
+        {
+          "id": "p5-tech-pros-1",
+          "tag": "",
+          "template": "They can get a lot of useful/latest information on the Internet.",
+          "translation": "그들은 많은 유용한 정보/최신 정보를 얻을 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-tech-pros-2",
+          "tag": "",
+          "template": "They can [동사] anytime anywhere on their smartphones.",
+          "translation": "그들은 언제 어디서나 그들의 스마트폰으로 [동사]할 수 있다.",
+          "blanks": [
+            "동사"
+          ],
+          "memorized": true
+        },
+        {
+          "id": "p5-tech-pros-3",
+          "tag": "",
+          "template": "It's faster and convenient.",
+          "translation": "이것은 더 빠르고 편리하다.",
+          "blanks": [],
+          "memorized": false
+        }
+      ]
+    },
+    {
+      "id": "p5-tech-cons",
+      "name": "Part 5 · 기술 - 단점",
+      "description": "",
+      "notes": "",
+      "sentences": [
+        {
+          "id": "p5-tech-cons-1",
+          "tag": "",
+          "template": "There is a lot of inaccurate information on the Internet so it's not reliable.",
+          "translation": "인터넷에는 많은 부정확한 정보가 있어서 믿을 만하지 않다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-tech-cons-2",
+          "tag": "",
+          "template": "It is very distracting for students so they can't focus on their studies/work.",
+          "translation": "이것은 학생들에게 매우 집중을 분산시키는 것이라 학생들은 공부에 집중할 수 없다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-tech-cons-3",
+          "tag": "",
+          "template": "It's a waste of money.",
+          "translation": "이것은 돈 낭비다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-tech-cons-4",
+          "tag": "",
+          "template": "It's too expensive.",
+          "translation": "이것은 너무 지나치게 비싸다.",
+          "blanks": [],
+          "memorized": false
+        }
+      ]
+    },
+    {
+      "id": "p5-analog-pros",
+      "name": "Part 5 · 아날로그 - 장점",
+      "description": "",
+      "notes": "",
+      "sentences": [
+        {
+          "id": "p5-analog-pros-1",
+          "tag": "",
+          "template": "I can get responses right away.",
+          "translation": "나는 즉각적인 답변을 받을 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-analog-pros-2",
+          "tag": "",
+          "template": "I can understand the feeling of the speaker more accurately.",
+          "translation": "나는 화자의 감정을 더 정확하게 이해할 수 있다.",
+          "blanks": [],
+          "memorized": false
+        }
+      ]
+    },
+    {
+      "id": "p5-trait-social",
+      "name": "Part 5 · 특징 1) 타인과 잘 지내는 능력",
+      "description": "",
+      "notes": "예시 어휘: social skills(사회성), communication skills(소통능력), a good sense of humor(유머 감각), ability to solve conflicts(갈등 해결 능력), being friendly(친근함)\n적용 예문: Business leaders should have social skills. (비즈니스 리더는 사회성이 있어야 한다.)",
+      "sentences": [
+        {
+          "id": "p5-trait-social-1",
+          "tag": "",
+          "template": "They can make a friendly (work) atmosphere.",
+          "translation": "그들은 좋은 업무 분위기를 만들 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-trait-social-2",
+          "tag": "",
+          "template": "They can communicate with others better.",
+          "translation": "그들은 다른 사람들과 더 잘 소통할 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-trait-social-3",
+          "tag": "",
+          "template": "They can be good team players and make good relationships with others.",
+          "translation": "그들은 좋은 팀 플레이어가 될 수 있고 다른 사람들과 좋은 관계를 맺을 수 있다.",
+          "blanks": [],
+          "memorized": false
+        }
+      ]
+    },
+    {
+      "id": "p5-trait-character",
+      "name": "Part 5 · 특징 2) 좋은 성품과 성격",
+      "description": "",
+      "notes": "예시 어휘: patience(인내심), confidence(자신감), positive(긍정적인), passion(열정), hardworking(근면함), honesty(정직함), perseverance(끈기)\n적용 예문: 좋은 선생님은 열정이 있어야 한다. / 유명인사들(celebrities)은 10대의 좋은 롤모델(role model)이 될 수 있다.",
+      "sentences": [
+        {
+          "id": "p5-trait-character-1",
+          "tag": "",
+          "template": "They can have a good reputation.",
+          "translation": "그들은 좋은 평판을 가질 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-trait-character-2",
+          "tag": "",
+          "template": "They can be very influential.",
+          "translation": "그들은 매우 영향력 있을 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-trait-character-3",
+          "tag": "",
+          "template": "They can motivate others.",
+          "translation": "그들은 다른 사람들을 동기부여해줄 수 있다.",
+          "blanks": [],
+          "memorized": false
+        }
+      ]
+    },
+    {
+      "id": "p5-knowledge-skill",
+      "name": "Part 5 · 지식 / 능력 / 재능",
+      "description": "",
+      "notes": "예시 어휘: smart(똑똑한), knowledge(지식), experience(경험), math skills(수학 능력), problem-solving skills(문제 해결 능력), creativity(창의성), talent(재능), organizational skills(정리·계획 능력)\n적용 예문: 학생들은 creativity(창의성)를 갖추어야 한다.",
+      "sentences": [
+        {
+          "id": "p5-knowledge-skill-1",
+          "tag": "",
+          "template": "Everything is always changing and there is a lot of competition.",
+          "translation": "모든 것이 급변하고 경쟁이 치열하다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-knowledge-skill-2",
+          "tag": "",
+          "template": "They face a lot of challenges and difficulties.",
+          "translation": "그들은 많은 도전과 어려움을 직면하게 된다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p5-knowledge-skill-3",
+          "tag": "",
+          "template": "He is able to handle a variety of situations due to his creativity.",
+          "translation": "그는 그의 창의력 덕택에 다양한 상황을 잘 처리할 수 있다.",
+          "blanks": [],
+          "memorized": true
+        }
+      ]
+    },
+    {
+      "id": "p5-advice",
+      "name": "Part 5 · 조언 구하기",
+      "description": "",
+      "notes": "",
+      "sentences": [
+        {
+          "id": "p5-advice-1",
+          "tag": "",
+          "template": "They have a lot of experience/knowledge.",
+          "translation": "그들은 많은 경험과 지식을 가지고 있다.",
+          "blanks": [],
+          "memorized": false
+        }
+      ]
+    },
+    {
+      "id": "p5-work-env",
+      "name": "Part 5 · 업무 환경",
+      "description": "",
+      "notes": "",
+      "sentences": [
+        {
+          "id": "p5-work-env-1",
+          "tag": "",
+          "template": "Employees can work more efficiently and productively.",
+          "translation": "직원들은 더 효율적이고 생산적으로 일할 수 있다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p5-work-env-2",
+          "tag": "",
+          "template": "Employees can be more satisfied with their jobs.",
+          "translation": "직원들은 그들의 직장에 더 만족할 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-work-env-3",
+          "tag": "",
+          "template": "It can make a better work environment.",
+          "translation": "이것은 더 나은 업무 환경을 만든다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-work-env-4",
+          "tag": "",
+          "template": "They might appear less professional.",
+          "translation": "그들은 프로페셔널하게 보이지 않을 수 있다.",
+          "blanks": [],
+          "memorized": false
+        }
+      ]
+    },
+    {
+      "id": "p5-biz-success",
+      "name": "Part 5 · 기업 성공",
+      "description": "",
+      "notes": "",
+      "sentences": [
+        {
+          "id": "p5-biz-success-1",
+          "tag": "",
+          "template": "Customers will feel satisfied and remain loyal.",
+          "translation": "고객들은 만족할 것이고 고객충성도를 유지할 것이다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-biz-success-2",
+          "tag": "",
+          "template": "It will attract more customers.",
+          "translation": "이것은 더 많은 고객을 끌어들일 것이다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-biz-success-3",
+          "tag": "",
+          "template": "The business will be more successful.",
+          "translation": "그 기업은 더 성공할 것이다.",
+          "blanks": [],
+          "memorized": false
+        }
+      ]
+    },
+    {
+      "id": "p5-ad-effective",
+      "name": "Part 5 · 효과적인 광고",
+      "description": "",
+      "notes": "",
+      "sentences": [
+        {
+          "id": "p5-ad-effective-1",
+          "tag": "",
+          "template": "People frequently use N so it will be very effective.",
+          "translation": "사람들은 N를 자주 이용해서 더 효과적일 것이다.",
+          "blanks": [
+            "N"
+          ],
+          "memorized": false
+        }
+      ]
+    },
+    {
+      "id": "p5-stress-health",
+      "name": "Part 5 · 스트레스 & 건강",
+      "description": "",
+      "notes": "",
+      "sentences": [
+        {
+          "id": "p5-stress-health-1",
+          "tag": "",
+          "template": "It relieves their stress and they can relax.",
+          "translation": "이것은 그들의 스트레스를 풀어주고 그들은 쉴 수 있다.",
+          "blanks": [],
+          "memorized": true
+        },
+        {
+          "id": "p5-stress-health-2",
+          "tag": "",
+          "template": "It is good for their (physical/mental) health.",
+          "translation": "이것은 그들의 신체적/정신적 건강에 좋다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-stress-health-3",
+          "tag": "",
+          "template": "It is not good for their health.",
+          "translation": "이것은 그들의 건강에 좋지 않다.",
+          "blanks": [],
+          "memorized": false
+        }
+      ]
+    },
+    {
+      "id": "p5-environment",
+      "name": "Part 5 · 환경",
+      "description": "",
+      "notes": "",
+      "sentences": [
+        {
+          "id": "p5-environment-1",
+          "tag": "",
+          "template": "It is good for the environment.",
+          "translation": "이것은 환경에 좋다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-environment-2",
+          "tag": "",
+          "template": "Pollution is a serious issue these days.",
+          "translation": "환경오염은 요즘 매우 심각한 문제다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-environment-3",
+          "tag": "",
+          "template": "It can make a cleaner environment.",
+          "translation": "이것은 더 깨끗한 환경을 만들 수 있다.",
+          "blanks": [],
+          "memorized": false
+        },
+        {
+          "id": "p5-environment-4",
+          "tag": "",
+          "template": "We will be able to protect the environment.",
+          "translation": "우리는 환경을 보호할 수 있을 것이다.",
+          "blanks": [],
+          "memorized": false
+        }
+      ]
+    },
+    {
+      "id": "compare-template",
+      "name": "Part 5 · 과거 vs 현재 비교 답변 템플릿",
+      "description": "비교 문제(과거와 현재)에 답할 때 쓰는 4단계 답변 구조. 뼈대를 통째로 외워서 문제에 맞게 내용만 바꿔 넣으세요.",
+      "notes": "참고 표현: Thanks to technology / They didn't have N.",
+      "sentences": [
+        {
+          "id": "compare-1",
+          "tag": "답변 구조",
+          "template": "1) Most of all, [이유 문장]. 2) So, [현재 상황]. 3) However in the past, [반대 상황]. 4) So, [과거 상황].",
+          "translation": "1) 무엇보다도, 이유 문장 2) 그래서, 문제를 참고해서 현재 상황 말하기 3) 하지만 과거에는, 위 이유의 반대 상황 4) 그래서, 문제를 참고해서 과거 상황 말하기",
+          "blanks": [
+            "이유 문장",
+            "현재 상황",
+            "반대 상황",
+            "과거 상황"
+          ],
+          "memorized": false
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "categoryId": "part3",
+      "question": "Do you think it is better for students to study alone or in groups? Why?",
+      "modelAnswer": ""
+    },
+    {
+      "id": "ex-2",
+      "categoryId": "p5-tech-pros",
+      "question": "What are the advantages of using smartphones to get information?",
+      "modelAnswer": ""
+    }
+  ]
+}

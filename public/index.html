@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>토익 스피킹 만능문장 암기</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>🗣️ 토익 스피킹 만능문장</h1>
+    <nav class="tabs">
+      <button class="tab-btn active" data-tab="sentences">만능문장 암기</button>
+      <button class="tab-btn" data-tab="examples">예시문제 연습</button>
+      <button class="tab-btn" data-tab="grading">모의고사 채점</button>
+    </nav>
+  </header>
+
+  <main class="app-main">
+    <!-- ===== 만능문장 탭 ===== -->
+    <section id="tab-sentences" class="tab-panel active">
+      <aside class="sidebar">
+        <h2>카테고리</h2>
+        <ul id="category-list" class="category-list"></ul>
+      </aside>
+
+      <div class="content">
+        <div class="content-header">
+          <h2 id="current-category-name">전체</h2>
+          <div class="header-actions">
+            <button id="btn-random-quiz" class="btn btn-accent">🎲 랜덤 암기 모드</button>
+            <button id="btn-add-sentence" class="btn btn-primary">+ 문장 추가</button>
+          </div>
+        </div>
+        <p id="current-category-desc" class="category-desc"></p>
+        <div id="sentence-list" class="card-list"></div>
+      </div>
+    </section>
+
+    <!-- ===== 예시문제 탭 ===== -->
+    <section id="tab-examples" class="tab-panel">
+      <div class="content full">
+        <div class="content-header">
+          <h2>예시문제 연습</h2>
+          <button id="btn-add-example" class="btn btn-primary">+ 예시문제 추가</button>
+        </div>
+        <div id="example-list" class="card-list"></div>
+      </div>
+    </section>
+
+    <!-- ===== 모의고사 채점 탭 ===== -->
+    <section id="tab-grading" class="tab-panel">
+      <div class="content full">
+        <div class="content-header">
+          <h2>🎧 실전 모의고사 채점</h2>
+        </div>
+        <p class="category-desc">유튜브 등에서 토익 스피킹 모의고사를 재생하면서, 들리는 문제를 아래에 적고 마이크로 답변을 녹음하세요. AI가 예상 점수, 첨삭, 만능문장을 활용한 추천 답안을 만들어드려요.</p>
+
+        <div class="grading-card">
+          <label>문제 (들은 내용을 적어주세요)</label>
+          <textarea id="grading-question" rows="3" placeholder="예: Do you think it is better to work in a team or alone? Why?"></textarea>
+
+          <label>참고할 만능문장 카테고리 (선택)</label>
+          <select id="grading-category"></select>
+
+          <div class="practice-controls">
+            <button id="btn-grading-record" class="btn btn-record">🎙️ 답변 녹음 시작</button>
+            <span id="grading-timer" class="record-status">00:00</span>
+          </div>
+
+          <label>내가 말한 답변 (인식 결과, 직접 수정 가능)</label>
+          <textarea id="grading-transcript" rows="5" placeholder="녹음하면 여기에 자동으로 채워져요. 인식이 틀렸다면 직접 고쳐도 됩니다."></textarea>
+
+          <div class="modal-actions" style="justify-content:flex-start;">
+            <button id="btn-grading-submit" class="btn btn-primary">✨ AI 채점 받기</button>
+          </div>
+        </div>
+
+        <div id="grading-result" class="grading-result hidden"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 문장 추가/수정 모달 ===== -->
+  <div id="modal-sentence" class="modal-overlay hidden">
+    <div class="modal">
+      <h3 id="sentence-modal-title">문장 추가</h3>
+      <label>영어 문장 (빈칸은 [ ]로 표시, 예: [주제])</label>
+      <textarea id="input-template" rows="3" placeholder="I believe that [주제] is important because [이유]."></textarea>
+      <label>한글 해석</label>
+      <textarea id="input-translation" rows="2" placeholder="저는 [주제]가 중요하다고 생각합니다..."></textarea>
+      <label>주제 태그 (선택, 예: 스트레스)</label>
+      <input id="input-tag" type="text" placeholder="예: 돈 절약" />
+      <div class="modal-actions">
+        <button id="btn-cancel-sentence" class="btn btn-ghost">취소</button>
+        <button id="btn-save-sentence" class="btn btn-primary">저장</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 예시문제 추가 모달 ===== -->
+  <div id="modal-example" class="modal-overlay hidden">
+    <div class="modal">
+      <h3>예시문제 추가</h3>
+      <label>카테고리</label>
+      <select id="input-example-category"></select>
+      <label>문제 (영어)</label>
+      <textarea id="input-example-question" rows="3" placeholder="Do you think it is better to...?"></textarea>
+      <div class="modal-actions">
+        <button id="btn-cancel-example" class="btn btn-ghost">취소</button>
+        <button id="btn-save-example" class="btn btn-primary">저장</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 응용문장 생성 모달 ===== -->
+  <div id="modal-application" class="modal-overlay hidden">
+    <div class="modal modal-wide">
+      <h3>✨ 응용문장</h3>
+      <p class="modal-sub">템플릿 문장의 빈칸을 다양하게 채운 응용문장을 만들었어요. 마음에 들면 저장해서 새 문장으로 추가할 수 있어요.</p>
+      <div id="application-status" class="status-msg"></div>
+      <div id="application-list" class="app-sentence-list"></div>
+      <div class="modal-actions">
+        <button id="btn-close-application" class="btn btn-ghost">닫기</button>
+        <button id="btn-regen-application" class="btn btn-primary">다시 생성</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 말하기(음성인식) 연습 모달 ===== -->
+  <div id="modal-practice" class="modal-overlay hidden">
+    <div class="modal modal-wide">
+      <h3>🎤 말하기 연습</h3>
+      <div class="practice-target">
+        <p id="practice-target-en" class="practice-en"></p>
+        <p id="practice-target-ko" class="practice-ko"></p>
+        <button id="btn-tts" class="btn btn-ghost btn-sm">🔊 원어민 발음 듣기</button>
+      </div>
+
+      <div class="practice-controls">
+        <button id="btn-record" class="btn btn-record">🎙️ 녹음 시작</button>
+        <span id="record-status" class="record-status"></span>
+      </div>
+
+      <div class="practice-result">
+        <label>내가 말한 내용 (인식 결과)</label>
+        <p id="practice-transcript" class="practice-transcript">아직 녹음하지 않았습니다.</p>
+        <div id="practice-score" class="practice-score hidden">
+          <div class="score-bar-wrap"><div id="score-bar" class="score-bar"></div></div>
+          <span id="score-text"></span>
+        </div>
+        <div id="practice-diff" class="practice-diff"></div>
+      </div>
+
+      <div class="modal-actions">
+        <button id="btn-close-practice" class="btn btn-ghost">닫기</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 랜덤 암기 퀴즈 모달 ===== -->
+  <div id="modal-quiz" class="modal-overlay hidden">
+    <div class="modal modal-wide">
+      <h3>🎲 랜덤 암기 모드</h3>
+
+      <div id="quiz-setup">
+        <label>범위</label>
+        <select id="quiz-scope">
+          <option value="all">전체 문장</option>
+          <option value="category">현재 카테고리만</option>
+          <option value="unmemorized">아직 암기 안 한 문장만</option>
+        </select>
+        <div class="modal-actions">
+          <button id="btn-quiz-cancel-setup" class="btn btn-ghost">취소</button>
+          <button id="btn-quiz-start" class="btn btn-primary">시작</button>
+        </div>
+      </div>
+
+      <div id="quiz-play" class="hidden">
+        <div class="quiz-meta">
+          <span id="quiz-category-name" class="category-tag"></span>
+          <span id="quiz-progress" class="record-status"></span>
+        </div>
+        <p id="quiz-korean" class="quiz-korean"></p>
+        <span id="quiz-tag" class="tag-badge hidden"></span>
+
+        <div class="practice-controls">
+          <button id="btn-quiz-record" class="btn btn-record">🎙️ 말하기</button>
+          <span id="quiz-record-status" class="record-status"></span>
+        </div>
+
+        <label>내가 말한 내용 (인식 결과)</label>
+        <p id="quiz-transcript" class="practice-transcript">아직 녹음하지 않았습니다.</p>
+        <div id="quiz-score" class="practice-score hidden">
+          <div class="score-bar-wrap"><div id="quiz-score-bar" class="score-bar"></div></div>
+          <span id="quiz-score-text"></span>
+        </div>
+        <div id="quiz-diff" class="practice-diff"></div>
+
+        <div id="quiz-answer" class="answer-box hidden">
+          <div class="en" id="quiz-answer-en"></div>
+        </div>
+
+        <div class="modal-actions">
+          <button id="btn-quiz-reveal" class="btn btn-ghost btn-sm">👀 정답 보기</button>
+          <span class="spacer"></span>
+          <button id="btn-quiz-mark" class="btn btn-ghost btn-sm">✓ 외웠음으로 표시</button>
+          <button id="btn-quiz-next" class="btn btn-primary">다음 문제 →</button>
+        </div>
+        <div class="modal-actions">
+          <button id="btn-quiz-close" class="btn btn-ghost">종료</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
